@@ -12,3 +12,4 @@ C:\Users\hp\source\repos\ConsoleApp1\ConsoleApp10\ConsoleApp10\obj\Debug\net10.0
 C:\Users\hp\source\repos\ConsoleApp1\ConsoleApp10\ConsoleApp10\obj\Debug\net10.0\ConsoleApp10.pdb
 C:\Users\hp\source\repos\ConsoleApp1\ConsoleApp10\ConsoleApp10\obj\Debug\net10.0\ConsoleApp10.genruntimeconfig.cache
 C:\Users\hp\source\repos\ConsoleApp1\ConsoleApp10\ConsoleApp10\obj\Debug\net10.0\ref\ConsoleApp10.dll
+C:\Users\hp\source\repos\ConsoleApp1\ConsoleApp10\ConsoleApp10\obj\Debug\net10.0\ConsoleApp10.sourcelink.json
